@@ -1,0 +1,36 @@
+{
+  "name": "mutual-fund-faq-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A facts-only mutual fund FAQ assistant for SBI Mutual Fund schemes and Kuvera statements.",
+  "homepage": "https://mutual-fund-faq-assistant-lovat.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Psgoud95/Mutual-fund-FAQ-assistant.git"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "overrides": {
+    "postcss": "^8.5.34"
+  }
+}

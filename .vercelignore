@@ -1,0 +1,6 @@
+_archive
+zomato-lite
+node_modules
+.next
+out
+*.zip
